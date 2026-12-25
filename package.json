@@ -1,0 +1,27 @@
+{
+  "name": "fundtrack",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/palsriadi/fundtrack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/palsriadi/fundtrack/issues"
+  },
+  "homepage": "https://github.com/palsriadi/fundtrack#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5"
+  }
+}
